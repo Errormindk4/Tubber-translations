@@ -1746,7 +1746,7 @@
     "new-offer": "Boek met vertrouwen",
     "spring-deals-new": "Tubber account",
     "free-cancellation-link": "https://www.tubber.com/nl/how-it-works/",
-    "best-deal-link": "https://www.tubber.com/nl/search/croatia/?locations=croatia,greece,italy&currency=EUR&amp%3Bstart_date=2027-07-24&amp%3Blocations=croatia,greece,italy&amp%3BsortBy=%2Bdiscount&amp%3Bcurrency=EUR",
+    "best-deal-link": "https://www.tubber.com/nl/search/croatia/?duration=7&start_date=2027-07-24&locations=croatia,greece&currency=EUR&amp%3Bstart_date=2027-07-24&amp%3Blocations=croatia,greece,italy&amp%3BsortBy=%2Bdiscount&amp%3Bcurrency=EUR",
     "top-flotillas-link": "https://www.tubber.com/nl/flotillas/",
     "credits-spent": "Credits besteed",
     "expiration-dates-for-credits": "Vervaldatum van credits:",
